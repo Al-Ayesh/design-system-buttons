@@ -1,0 +1,288 @@
+/* ===========================================
+   BUTTON 3D - ALARM STYLE BUTTONS
+   =========================================== */
+
+/* FRONT ORIENTATION */
+.alarm-base-front {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  background: #cacaca;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alarm-base-front .depth {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 28px;
+  background: linear-gradient(to bottom, #888, #555);
+}
+
+.alarm-btn-front {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid rgba(175, 0, 0, 0.63);
+  background: radial-gradient(circle at 35% 35%, #ff4040, #d60505 50%, #a00000);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+  z-index: 2;
+  top: -30px;
+  box-shadow: 0 24px 1px 0 #af0000, 0 12px 1px 0 #af0000;
+  transition: all 0.25s ease;
+}
+
+.alarm-btn-front:hover,
+.alarm-btn-front.hovered {
+  top: -24px;
+  box-shadow: 0 18px 1px 0 #af0000, 0 8px 1px 0 #af0000;
+}
+
+.alarm-btn-front:active,
+.alarm-btn-front.pressed {
+  top: -16px;
+  box-shadow: 0 6px 1px 0 #af0000, 0 2px 1px 0 #af0000;
+}
+
+/* PERSPECTIVE ORIENTATION */
+.alarm-base-perspective {
+  position: relative;
+  width: 140px;
+  height: 130px;
+  background: #cacaca;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alarm-base-perspective .depth-bottom {
+  position: absolute;
+  top: 100%;
+  right: -14px;
+  width: calc(100% + 14px);
+  height: 28px;
+  background: linear-gradient(to bottom, #888, #555);
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 100%, 0 100%);
+}
+
+.alarm-base-perspective .depth-right {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: 14px;
+  height: calc(100% + 28px);
+  background: linear-gradient(to right, #666, #444);
+  clip-path: polygon(0 0, 100% 28px, 100% 100%, 0 calc(100% - 28px));
+}
+
+.alarm-btn-perspective {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid rgba(175, 0, 0, 0.63);
+  background: radial-gradient(circle at 35% 35%, #ff4040, #d60505 50%, #a00000);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+  z-index: 2;
+  top: -12px;
+  left: -12px;
+  box-shadow: 10px 18px 1px 0 #af0000;
+  transition: all 0.25s ease;
+}
+
+.alarm-btn-perspective:hover,
+.alarm-btn-perspective.hovered {
+  top: -7px;
+  left: -7px;
+  box-shadow: 6px 13px 1px 0 #af0000;
+}
+
+.alarm-btn-perspective:active,
+.alarm-btn-perspective.pressed {
+  top: 2px;
+  left: 2px;
+  box-shadow: 6px 6px 1px 0 #af0000;
+}
+
+/* ISOMETRIC ORIENTATION */
+.alarm-base-isometric {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  background: #cacaca;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.alarm-base-isometric .depth-bottom {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: calc(100% + 14px);
+  height: 28px;
+  background: linear-gradient(to bottom, #888, #555);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 100%, 0 100%);
+}
+
+.alarm-base-isometric .depth-right {
+  position: absolute;
+  left: 100%;
+  top: 0;
+  width: 14px;
+  height: calc(100% + 28px);
+  background: linear-gradient(to right, #666, #444);
+  clip-path: polygon(0 0, 100% 28px, 100% calc(100% - 28px), 0 100%);
+}
+
+.alarm-btn-isometric {
+  position: relative;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid rgba(175, 0, 0, 0.63);
+  background: radial-gradient(circle at 35% 35%, #ff4040, #d60505 50%, #a00000);
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+  z-index: 2;
+  top: -12px;
+  left: -12px;
+  box-shadow: 9px 18px 1px 0 #af0000;
+  transition: all 0.25s ease;
+}
+
+.alarm-btn-isometric:hover,
+.alarm-btn-isometric.hovered {
+  top: -7px;
+  left: -7px;
+  box-shadow: 5px 13px 1px 0 #af0000;
+}
+
+.alarm-btn-isometric:active,
+.alarm-btn-isometric.pressed {
+  top: 2px;
+  left: 2px;
+  box-shadow: 5px 5px 1px 0 #af0000;
+}
+
+/* MOUNTED ORIENTATION */
+.alarm-mounted-container {
+  position: relative;
+  width: 95px;
+  height: 180px;
+}
+
+.alarm-mounted-cylinder {
+  position: absolute;
+  width: 66px;
+  right: 10px;
+  top: 45px;
+  height: 88px;
+  transform: skewX(-8deg);
+  z-index: 10;
+}
+
+.alarm-btn-mounted {
+  position: absolute;
+  width: 66px;
+  height: 51px;
+  border-radius: 50%;
+  left: 0;
+  top: 0;
+  background: radial-gradient(ellipse at 40% 35%, #ff5050 0%, #d60505 40%, #b00000 100%);
+  border: 1.5px solid rgba(140, 0, 0, 0.7);
+  color: rgb(255, 255, 255);
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  outline: none;
+  z-index: 5;
+  transition: top 0.25s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.alarm-btn-mounted.pressed {
+  top: 14px;
+}
+
+.alarm-mounted-body {
+  position: absolute;
+  width: 66px;
+  left: 0;
+  top: 26px;
+  height: 21px;
+  background: linear-gradient(to right, #600000 0%, #900000 15%, #c00000 50%, #900000 85%, #600000 100%);
+  z-index: 4;
+  transition: all 0.25s ease;
+}
+
+.alarm-mounted-body.pressed {
+  top: 40px;
+  height: 7px;
+}
+
+.alarm-mounted-base-ellipse {
+  position: absolute;
+  width: 66px;
+  height: 51px;
+  border-radius: 50%;
+  left: 0;
+  top: 21px;
+  background: linear-gradient(to right, #600000 0%, #900000 15%, #c00000 50%, #900000 85%, #600000 100%);
+  border: 1.5px solid rgba(100, 0, 0, 0.8);
+  z-index: 3;
+}
+
+.alarm-mounted-cube {
+  position: absolute;
+  bottom: 28px;
+  left: 0;
+  width: 94px;
+  height: 96px;
+}
+
+.alarm-mounted-cube-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 86px;
+  height: 78px;
+  background: linear-gradient(135deg, #5a5a5a, #3a3a3a);
+}
+
+.alarm-mounted-cube-bottom {
+  position: absolute;
+  top: 78px;
+  left: 0;
+  width: 94px;
+  height: 16px;
+  background: linear-gradient(to bottom, #888, #555);
+  clip-path: polygon(9px 0, 100% 0, calc(100% - 9px) 100%, 0 100%);
+}
+
+.alarm-mounted-cube-left {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 9px;
+  height: 96px;
+  background: linear-gradient(to left, #666, #444);
+  clip-path: polygon(0 17px, 100% 0, 100% 78px, 0 95px);
+}

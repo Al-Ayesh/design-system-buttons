@@ -1,0 +1,42 @@
+.circle-button {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  user-select: none;
+  border-width: 2px;
+  border-style: solid;
+}
+
+.circle-button:hover {
+  transform: scale(1.05);
+}
+
+.circle-button:active {
+  transform: scale(0.95);
+}
+
+.circle-button.primary {
+  background: radial-gradient(circle, #ff4d4d 10%, #b30000 70%);
+  border-color: #8b0000;
+}
+
+.circle-button.primary:hover {
+  box-shadow: 0 5px 10px rgba(255, 0, 0, 0.5);
+}
+
+.circle-button.secondary {
+  background: radial-gradient(circle, #66ff66 10%, #339933 70%);
+  border-color: #1d661d;
+}
+
+.circle-button.secondary:hover {
+  box-shadow: 0 5px 10px rgba(0, 255, 0, 0.5);
+}
